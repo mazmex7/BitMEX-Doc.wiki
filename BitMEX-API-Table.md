@@ -1,4 +1,5 @@
-API tables of [BitMEX API Explorer](https://www.bitmex.com/api/explorer/)
+BitMEX の API テーブルです。  
+公式のドキュメントはこちら。[BitMEX API Explorer](https://www.bitmex.com/api/explorer/)
 
 ## Announcement
 Public Announcements
