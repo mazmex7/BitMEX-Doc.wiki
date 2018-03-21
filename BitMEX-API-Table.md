@@ -172,7 +172,7 @@ Account Operations
 | POST | /user/confirmEmail |  |  |
 | POST | /user/confirmEnableTFA |  |  |
 | POST | /user/confirmWithdrawal |  |  |
-| PGETST | /user/depositAddress |  |  |
+| GET | /user/depositAddress |  |  |
 | POST | /user/disableTFA |  |  |
 | POST | /user/logout |  |  |
 | POST | /user/logoutAll |  |  |
