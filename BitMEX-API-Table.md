@@ -1,4 +1,4 @@
-Welcome to the BitMEX-Doc wiki!
+API tables of [BitMEX API Explorer](https://www.bitmex.com/api/explorer/)
 
 ## Announcement
 Public Announcements
